@@ -1,14 +1,28 @@
 {
-  "generated_at": "2026-11-09T22:02:07.253Z",
+  "generated_at": "2026-11-16T21:45:04.324Z",
   "range": "short_term",
   "range_label": "nas últimas 4 semanas",
   "tracks": [
+    {
+      "name": "Cantaloop (Flip Fantasia)",
+      "artist": "Us3, Rahsaan, Gerard Presencer",
+      "album": "Hand On The Torch",
+      "image": "https://i.scdn.co/image/ab67616d00001e0243652f722c146ccaf19e2019",
+      "url": "https://open.spotify.com/track/06DSI8L6IT8SizCw3JLckz"
+    },
     {
       "name": "TUCA DONKA",
       "artist": "DJ FKU, CURSEDEVIL, Skorde",
       "album": "TUCA DONKA",
       "image": "https://i.scdn.co/image/ab67616d00001e029d6fdeae1a36f47bdded2961",
       "url": "https://open.spotify.com/track/0fRZPudbhfzCRZQMJhPRcU"
+    },
+    {
+      "name": "Dublê de Vaqueiro",
+      "artist": "Renanzin Pressão, Chicão do Piseiro",
+      "album": "Dublê de Vaqueiro",
+      "image": "https://i.scdn.co/image/ab67616d00001e02a7c231cdea69738ef91e4310",
+      "url": "https://open.spotify.com/track/2pYyD2wfFE1zgoZg2u59W0"
     },
     {
       "name": "Bullwinkle, Pt. II",
@@ -18,11 +32,18 @@
       "url": "https://open.spotify.com/track/5Hn7uZqDarw5VTNX1XluV3"
     },
     {
-      "name": "Que calor",
-      "artist": "Los Pibes Chorros",
-      "album": "Pibes Chorros - Criando Cuervos",
-      "image": "https://i.scdn.co/image/ab67616d00001e028bf5fa765adf517eb9411104",
-      "url": "https://open.spotify.com/track/0RDDMvevLZkkBhAHP2mNpb"
+      "name": "Low Rider",
+      "artist": "War",
+      "album": "Why Can't We Be Friends?",
+      "image": "https://i.scdn.co/image/ab67616d00001e02a07cc88003498f7559787673",
+      "url": "https://open.spotify.com/track/7Bz8yww6UMbTgTVLG6zbI4"
+    },
+    {
+      "name": "I Don't Fuck With You",
+      "artist": "Big Sean, E-40",
+      "album": "Dark Sky Paradise",
+      "image": "https://i.scdn.co/image/ab67616d00001e0250192d5f728fea13fb3af203",
+      "url": "https://open.spotify.com/track/7FYH5AW3bVfZHJIQpq3UOA"
     },
     {
       "name": "Mingau de Açai",
@@ -30,13 +51,6 @@
       "album": "Siriá (Analog Africa No. 16)",
       "image": "https://i.scdn.co/image/ab67616d00001e02074ff39aef3046e470db59b1",
       "url": "https://open.spotify.com/track/1s2va8g3aG5xNZANRUbid6"
-    },
-    {
-      "name": "Everything We Need",
-      "artist": "Kanye West, Ty Dolla $ign, Ant Clemons",
-      "album": "JESUS IS KING",
-      "image": "https://i.scdn.co/image/ab67616d00001e021bb797bbfe2480650b6c2964",
-      "url": "https://open.spotify.com/track/24bnCCysWnbNRNUT4LpHcP"
     },
     {
       "name": "Kiriê",
@@ -60,11 +74,18 @@
       "url": "https://open.spotify.com/track/6HjtZWIo0bh0KLD8Tq4ujR"
     },
     {
-      "name": "I Don't Fuck With You",
-      "artist": "Big Sean, E-40",
-      "album": "Dark Sky Paradise",
-      "image": "https://i.scdn.co/image/ab67616d00001e0250192d5f728fea13fb3af203",
-      "url": "https://open.spotify.com/track/7FYH5AW3bVfZHJIQpq3UOA"
+      "name": "A OITAVA MARAVILHA VS ATABACADA",
+      "artist": "Lc Das Casinhas, MC Meno K, Barulhentarecords",
+      "album": "A OITAVA MARAVILHA VS ATABACADA",
+      "image": "https://i.scdn.co/image/ab67616d00001e02d4f94982f9df72d7527dab1a",
+      "url": "https://open.spotify.com/track/7Ktoy7rAvwqx09WvNcTdUs"
+    },
+    {
+      "name": "Evolução",
+      "artist": "Renanzin Pressão, Karllos vianna",
+      "album": "Evolução",
+      "image": "https://i.scdn.co/image/ab67616d00001e0244f0f2113c695e17e2df8089",
+      "url": "https://open.spotify.com/track/1VyCBiifgVtI9xCLUNBqip"
     },
     {
       "name": "Yègellé Tezeta",
@@ -72,6 +93,20 @@
       "album": "New York - Addis - London: The Story of Ethio Jazz 1965-1975",
       "image": "https://i.scdn.co/image/ab67616d00001e0205ae534a661e44f25951e41b",
       "url": "https://open.spotify.com/track/0fxjsll9jmmRgMFbwdp4Xg"
+    },
+    {
+      "name": "garota",
+      "artist": "Os Garotin",
+      "album": "OS GAROTIN DE SÃO GONÇALO",
+      "image": "https://i.scdn.co/image/ab67616d00001e02091ecec386a7f74aa484af1b",
+      "url": "https://open.spotify.com/track/1gWCSMEOmVFhltid7q8xTz"
+    },
+    {
+      "name": "Everything We Need",
+      "artist": "Kanye West, Ty Dolla $ign, Ant Clemons",
+      "album": "JESUS IS KING",
+      "image": "https://i.scdn.co/image/ab67616d00001e021bb797bbfe2480650b6c2964",
+      "url": "https://open.spotify.com/track/24bnCCysWnbNRNUT4LpHcP"
     },
     {
       "name": "Despedida",
@@ -86,13 +121,6 @@
       "album": "Seal",
       "image": "https://i.scdn.co/image/ab67616d00001e0233d4866ed921300e8ef50808",
       "url": "https://open.spotify.com/track/3YKptz29AsOlm7WAVnztBh"
-    },
-    {
-      "name": "Bella Menina",
-      "artist": "Lord Funk, Moar",
-      "album": "Nova Onda",
-      "image": "https://i.scdn.co/image/ab67616d00001e0257b21da391cac10bb4474c44",
-      "url": "https://open.spotify.com/track/3aXobk9ENxA1Z1sXvxmVNs"
     },
     {
       "name": "Hóstia",
@@ -114,34 +142,6 @@
       "album": "Popular (Music from the HBO Original Series)",
       "image": "https://i.scdn.co/image/ab67616d00001e024c8f092adc59b4bf4212389d",
       "url": "https://open.spotify.com/track/6WzRpISELf3YglGAh7TXcG"
-    },
-    {
-      "name": "World, Hold On - FISHER Rework",
-      "artist": "Bob Sinclar, Steve Edwards, FISHER",
-      "album": "World, Hold On (FISHER Rework)",
-      "image": "https://i.scdn.co/image/ab67616d00001e02c272f11aee228a5089cb4501",
-      "url": "https://open.spotify.com/track/6ryWXzeSbDX5cebOrgjMKL"
-    },
-    {
-      "name": "Eu Vi Gnomos",
-      "artist": "Tihuana",
-      "album": "Ilegal",
-      "image": "https://i.scdn.co/image/ab67616d00001e02b4c12f1b2e3073039bf422b0",
-      "url": "https://open.spotify.com/track/1JMSUKYjUnI4BWcOWUDG37"
-    },
-    {
-      "name": "garota",
-      "artist": "Os Garotin",
-      "album": "OS GAROTIN DE SÃO GONÇALO",
-      "image": "https://i.scdn.co/image/ab67616d00001e02091ecec386a7f74aa484af1b",
-      "url": "https://open.spotify.com/track/1gWCSMEOmVFhltid7q8xTz"
-    },
-    {
-      "name": "Red Label ou Ice",
-      "artist": "Djavú, DJ Juninho Portugal",
-      "album": "Ao Vivo em Itambé",
-      "image": "https://i.scdn.co/image/ab67616d00001e02a1c9e34f4d8d82aa2b02fa4b",
-      "url": "https://open.spotify.com/track/2LzzhIpgtcHhFCETB5rx2L"
     }
   ]
 }
