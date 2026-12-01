@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-23T23:32:50.065Z",
+  "generated_at": "2026-12-01T01:23:18.807Z",
   "range": "short_term",
   "range_label": "nas últimas 4 semanas",
   "tracks": [
@@ -11,11 +11,11 @@
       "url": "https://open.spotify.com/track/06DSI8L6IT8SizCw3JLckz"
     },
     {
-      "name": "TUCA DONKA",
-      "artist": "DJ FKU, CURSEDEVIL, Skorde",
-      "album": "TUCA DONKA",
-      "image": "https://i.scdn.co/image/ab67616d00001e029d6fdeae1a36f47bdded2961",
-      "url": "https://open.spotify.com/track/0fRZPudbhfzCRZQMJhPRcU"
+      "name": "JARDINEIRO",
+      "artist": "Planet Hemp, SekoBass",
+      "album": "JARDINEIROS",
+      "image": "https://i.scdn.co/image/ab67616d00001e026903be287d03e9692e005dcb",
+      "url": "https://open.spotify.com/track/1snMZC9x7LKMcjjW2Cc5G8"
     },
     {
       "name": "DotA - Radio Edit",
@@ -23,6 +23,13 @@
       "album": "LOL (2008 yellow bonus version/no videos_France)",
       "image": "https://i.scdn.co/image/ab67616d00001e024699e8c0e35827c9249d1618",
       "url": "https://open.spotify.com/track/6HjtZWIo0bh0KLD8Tq4ujR"
+    },
+    {
+      "name": "Kátia Flávia, A Godiva Do Irajá / Incidental: Garota De Ipanema - Medley",
+      "artist": "Fernanda Abreu",
+      "album": "Raio X",
+      "image": "https://i.scdn.co/image/ab67616d00001e029bdb8d046c5fe3b2fbe98c79",
+      "url": "https://open.spotify.com/track/70lDFSVPl2SO70Emrmpxp9"
     },
     {
       "name": "Low Rider",
@@ -46,18 +53,18 @@
       "url": "https://open.spotify.com/track/3YKptz29AsOlm7WAVnztBh"
     },
     {
-      "name": "Bullwinkle, Pt. II",
-      "artist": "The Centurians",
-      "album": "Surfers' Pajama Party (US Release)",
-      "image": "https://i.scdn.co/image/ab67616d00001e02263f0ca16cd73c27e0975d0a",
-      "url": "https://open.spotify.com/track/5Hn7uZqDarw5VTNX1XluV3"
-    },
-    {
       "name": "I Don't Fuck With You",
       "artist": "Big Sean, E-40",
       "album": "Dark Sky Paradise",
       "image": "https://i.scdn.co/image/ab67616d00001e0250192d5f728fea13fb3af203",
       "url": "https://open.spotify.com/track/7FYH5AW3bVfZHJIQpq3UOA"
+    },
+    {
+      "name": "Funk Brother Soul",
+      "artist": "Gerson King Combo",
+      "album": "Gerson King Combo II",
+      "image": "https://i.scdn.co/image/ab67616d00001e023d2b10743ef71d74fd54ad7f",
+      "url": "https://open.spotify.com/track/4EDgR0arQiI3felepiy349"
     },
     {
       "name": "Mente de Felina",
@@ -67,13 +74,6 @@
       "url": "https://open.spotify.com/track/16DkN1UVdSx72ksy1vSqV9"
     },
     {
-      "name": "Mingau de Açai",
-      "artist": "Mestre Cupijó e Seu Ritmo",
-      "album": "Siriá (Analog Africa No. 16)",
-      "image": "https://i.scdn.co/image/ab67616d00001e02074ff39aef3046e470db59b1",
-      "url": "https://open.spotify.com/track/1s2va8g3aG5xNZANRUbid6"
-    },
-    {
       "name": "Kiriê",
       "artist": "Georgette",
       "album": "A Moça do Mar",
@@ -81,18 +81,11 @@
       "url": "https://open.spotify.com/track/3O2Y5GFEHVHBIEWpLQJYbJ"
     },
     {
-      "name": "Xote da Alegria",
-      "artist": "Falamansa",
-      "album": "Essa É Pra Vocês",
-      "image": "https://i.scdn.co/image/ab67616d00001e02b9ec563ef5e85bd6dfdcde9a",
-      "url": "https://open.spotify.com/track/3QQhhSRe31x9qs1NqlOuOS"
-    },
-    {
-      "name": "JARDINEIRO",
-      "artist": "Planet Hemp, SekoBass",
-      "album": "JARDINEIROS",
-      "image": "https://i.scdn.co/image/ab67616d00001e026903be287d03e9692e005dcb",
-      "url": "https://open.spotify.com/track/1snMZC9x7LKMcjjW2Cc5G8"
+      "name": "Na frente do reto - Acústico",
+      "artist": "O Rappa",
+      "album": "Acústico MTV",
+      "image": "https://i.scdn.co/image/ab67616d00001e02673f70702bf0ea6cf167de98",
+      "url": "https://open.spotify.com/track/363S04E4XhUN0hTN8ZSpzw"
     },
     {
       "name": "A OITAVA MARAVILHA VS ATABACADA",
@@ -109,6 +102,13 @@
       "url": "https://open.spotify.com/track/1VyCBiifgVtI9xCLUNBqip"
     },
     {
+      "name": "Maitá",
+      "artist": "Doris Monteiro",
+      "album": "Doris Monteiro Agora",
+      "image": "https://i.scdn.co/image/ab67616d00001e02d0a6c747383e725c93d0eed9",
+      "url": "https://open.spotify.com/track/0rqZWIhGrMaPSDlE31Ret1"
+    },
+    {
       "name": "garota",
       "artist": "Os Garotin",
       "album": "OS GAROTIN DE SÃO GONÇALO",
@@ -116,18 +116,11 @@
       "url": "https://open.spotify.com/track/1gWCSMEOmVFhltid7q8xTz"
     },
     {
-      "name": "Everything We Need",
-      "artist": "Kanye West, Ty Dolla $ign, Ant Clemons",
-      "album": "JESUS IS KING",
-      "image": "https://i.scdn.co/image/ab67616d00001e021bb797bbfe2480650b6c2964",
-      "url": "https://open.spotify.com/track/24bnCCysWnbNRNUT4LpHcP"
-    },
-    {
-      "name": "Despedida",
-      "artist": "Mestre Cupijó e Seu Ritmo",
-      "album": "Jambú E Os Míticos Sons Da Amazônia (Analog Africa No. 28)",
-      "image": "https://i.scdn.co/image/ab67616d00001e02ba15c7976c7071766df335c9",
-      "url": "https://open.spotify.com/track/2kx8JGv0XBJQycGGcVl8N5"
+      "name": "Cumbia Cienaguera",
+      "artist": "Aniceto Molina",
+      "album": "El Tigre Sabanero",
+      "image": "https://i.scdn.co/image/ab67616d00001e02433bdfec4809c169c54bdf05",
+      "url": "https://open.spotify.com/track/2fDvHhk6EZGaN7ADLIjLGF"
     },
     {
       "name": "Pick Up the Pieces",
@@ -135,6 +128,13 @@
       "album": "AWB",
       "image": "https://i.scdn.co/image/ab67616d00001e02d4a6817b14d3dea6f23c680c",
       "url": "https://open.spotify.com/track/2x1LQq8lsUzAA2wNj8yjC9"
+    },
+    {
+      "name": "Xote da Alegria",
+      "artist": "Falamansa",
+      "album": "Essa É Pra Vocês",
+      "image": "https://i.scdn.co/image/ab67616d00001e02b9ec563ef5e85bd6dfdcde9a",
+      "url": "https://open.spotify.com/track/3QQhhSRe31x9qs1NqlOuOS"
     },
     {
       "name": "Hóstia",
