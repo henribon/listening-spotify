@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-08T01:30:30.931Z",
+  "generated_at": "2026-12-15T09:41:43.092Z",
   "range": "short_term",
   "range_label": "nas últimas 4 semanas",
   "tracks": [
     {
-      "name": "Cantaloop (Flip Fantasia)",
-      "artist": "Us3, Rahsaan, Gerard Presencer",
-      "album": "Hand On The Torch",
-      "image": "https://i.scdn.co/image/ab67616d00001e0243652f722c146ccaf19e2019",
-      "url": "https://open.spotify.com/track/06DSI8L6IT8SizCw3JLckz"
+      "name": "Cumbia Cianaguera",
+      "artist": "La Luz Roja De San Marcos",
+      "album": "Los Exitos Mas Calientes",
+      "image": "https://i.scdn.co/image/ab67616d00001e02140c515edf8eeee019553b7f",
+      "url": "https://open.spotify.com/track/1Vfmi3mCenArbL67iRjuyv"
     },
     {
       "name": "Cumbia Cienaguera",
@@ -16,6 +16,13 @@
       "album": "El Tigre Sabanero",
       "image": "https://i.scdn.co/image/ab67616d00001e02433bdfec4809c169c54bdf05",
       "url": "https://open.spotify.com/track/2fDvHhk6EZGaN7ADLIjLGF"
+    },
+    {
+      "name": "Parrty - Pt. 1",
+      "artist": "Maceo And The Macks",
+      "album": "Maceo Parker: Funk Overlord",
+      "image": "https://i.scdn.co/image/ab67616d00001e0218c4916a50bd92c64df7c1f8",
+      "url": "https://open.spotify.com/track/202E9h0QzLMf6LCwSQZJqp"
     },
     {
       "name": "Diretoria",
@@ -32,18 +39,25 @@
       "url": "https://open.spotify.com/track/70lDFSVPl2SO70Emrmpxp9"
     },
     {
-      "name": "Low Rider",
-      "artist": "War",
-      "album": "Why Can't We Be Friends?",
-      "image": "https://i.scdn.co/image/ab67616d00001e02a07cc88003498f7559787673",
-      "url": "https://open.spotify.com/track/7Bz8yww6UMbTgTVLG6zbI4"
+      "name": "JARDINEIRO",
+      "artist": "Planet Hemp, SekoBass",
+      "album": "JARDINEIROS",
+      "image": "https://i.scdn.co/image/ab67616d00001e026903be287d03e9692e005dcb",
+      "url": "https://open.spotify.com/track/1snMZC9x7LKMcjjW2Cc5G8"
     },
     {
-      "name": "Kiss from a Rose",
-      "artist": "Seal",
-      "album": "Seal",
-      "image": "https://i.scdn.co/image/ab67616d00001e0233d4866ed921300e8ef50808",
-      "url": "https://open.spotify.com/track/3YKptz29AsOlm7WAVnztBh"
+      "name": "Chantilly",
+      "artist": "Naldo Benny",
+      "album": "Fundamental",
+      "image": "https://i.scdn.co/image/ab67616d00001e02f16eeee90453887fbdf684b5",
+      "url": "https://open.spotify.com/track/39D7wGTuu0bYlRln2ughQK"
+    },
+    {
+      "name": "Return of the Mack",
+      "artist": "Mark Morrison",
+      "album": "Return of the Mack",
+      "image": "https://i.scdn.co/image/ab67616d00001e0201841d493ec3808242042c0f",
+      "url": "https://open.spotify.com/track/3jDdpx9PMlfMBS5tOBHFm9"
     },
     {
       "name": "Latin Satin",
@@ -53,32 +67,11 @@
       "url": "https://open.spotify.com/track/7audjVmcMNNkDs9VdJSCqN"
     },
     {
-      "name": "Evolução",
-      "artist": "Renanzin Pressão, Karllos vianna",
-      "album": "Evolução",
-      "image": "https://i.scdn.co/image/ab67616d00001e0244f0f2113c695e17e2df8089",
-      "url": "https://open.spotify.com/track/1VyCBiifgVtI9xCLUNBqip"
-    },
-    {
-      "name": "JARDINEIRO",
-      "artist": "Planet Hemp, SekoBass",
-      "album": "JARDINEIROS",
-      "image": "https://i.scdn.co/image/ab67616d00001e026903be287d03e9692e005dcb",
-      "url": "https://open.spotify.com/track/1snMZC9x7LKMcjjW2Cc5G8"
-    },
-    {
-      "name": "Parrty - Pt. 1",
-      "artist": "Maceo And The Macks",
-      "album": "Maceo Parker: Funk Overlord",
-      "image": "https://i.scdn.co/image/ab67616d00001e0218c4916a50bd92c64df7c1f8",
-      "url": "https://open.spotify.com/track/202E9h0QzLMf6LCwSQZJqp"
-    },
-    {
-      "name": "Dublê de Vaqueiro",
-      "artist": "Renanzin Pressão, Chicão do Piseiro",
-      "album": "Dublê de Vaqueiro",
-      "image": "https://i.scdn.co/image/ab67616d00001e02a7c231cdea69738ef91e4310",
-      "url": "https://open.spotify.com/track/2pYyD2wfFE1zgoZg2u59W0"
+      "name": "Tranqüilo",
+      "artist": "Marcelinho Da Lua, Bi Ribeiro, Black Alien",
+      "album": "Tranqüilo!",
+      "image": "https://i.scdn.co/image/ab67616d00001e02101597d154a7f606117c76b6",
+      "url": "https://open.spotify.com/track/59dxApcsU7GPDiMGxjIc6x"
     },
     {
       "name": "Outstanding",
@@ -88,18 +81,60 @@
       "url": "https://open.spotify.com/track/2yd0XI7g0BhAgY9GkpPClU"
     },
     {
-      "name": "El amor volverá",
-      "artist": "Media Naranja",
-      "album": "Tu Otra Mitad/La Mitad Que Faltaba",
-      "image": "https://i.scdn.co/image/ab67616d00001e02dbcca9a2db3123681c6af34b",
-      "url": "https://open.spotify.com/track/5JxZ6xhxneaOQZwXpBrNZT"
+      "name": "De Graça",
+      "artist": "Marcelo Jeneci",
+      "album": "De Graça",
+      "image": "https://i.scdn.co/image/ab67616d00001e022629950779fbb8a53277643e",
+      "url": "https://open.spotify.com/track/638Sr3UZLksSnozazLeMzn"
     },
     {
-      "name": "A OITAVA MARAVILHA VS ATABACADA",
-      "artist": "Lc Das Casinhas, MC Meno K, Barulhentarecords",
-      "album": "A OITAVA MARAVILHA VS ATABACADA",
-      "image": "https://i.scdn.co/image/ab67616d00001e02d4f94982f9df72d7527dab1a",
-      "url": "https://open.spotify.com/track/7Ktoy7rAvwqx09WvNcTdUs"
+      "name": "Perfidia",
+      "artist": "Pérez Prado",
+      "album": "Coleccion Original",
+      "image": "https://i.scdn.co/image/ab67616d00001e023c5cd1123694baa75c07138d",
+      "url": "https://open.spotify.com/track/7j3EoYkV1dW5s6vKlDdPlT"
+    },
+    {
+      "name": "S.O.S Amor",
+      "artist": "Ed Motta",
+      "album": "AOR (Brazilian Portuguese Version)",
+      "image": "https://i.scdn.co/image/ab67616d00001e0263d85aa5ffbfb7ac154d3fc5",
+      "url": "https://open.spotify.com/track/0rcsPoiEir4Q8qxT1H0x8o"
+    },
+    {
+      "name": "Não Pedi Pra Me Apaixonar",
+      "artist": "Bokaloka",
+      "album": "De Verdade - Ao Vivo",
+      "image": "https://i.scdn.co/image/ab67616d00001e02b0eea93da651d25d46ed9ad8",
+      "url": "https://open.spotify.com/track/0zvQ9pOQUeWYYp6uy7uvX7"
+    },
+    {
+      "name": "Victory Lap",
+      "artist": "Fred again.., Skepta, PlaqueBoyMax",
+      "album": "Victory Lap",
+      "image": "https://i.scdn.co/image/ab67616d00001e02bf705b821b031cefe91d7b90",
+      "url": "https://open.spotify.com/track/1lbNgoJ5iMrMluCyhI4OQP"
+    },
+    {
+      "name": "Introduction",
+      "artist": "MJ Cole",
+      "album": "Sincere",
+      "image": "https://i.scdn.co/image/ab67616d00001e0201b6584ded3c179cf4d769a7",
+      "url": "https://open.spotify.com/track/2BZoWCq5SGfXqTqJO7oeTA"
+    },
+    {
+      "name": "Woz",
+      "artist": "Igor Gonya, Borka & The Gang, We Are Neurotic, Cael Dadian",
+      "album": "Woz",
+      "image": "https://i.scdn.co/image/ab67616d00001e0226eabe063980afa9f57abc1c",
+      "url": "https://open.spotify.com/track/2hmzflhdLG0icNknzG7LxF"
+    },
+    {
+      "name": "We Are Family - 1995 Remaster",
+      "artist": "Sister Sledge",
+      "album": "We Are Family (1995 Remaster)",
+      "image": "https://i.scdn.co/image/ab67616d00001e02f66d92378b233aa8253e71d2",
+      "url": "https://open.spotify.com/track/5IKLwqBQG6KU6MP2zP80Nu"
     },
     {
       "name": "Lindo Lago Do Amor",
@@ -107,41 +142,6 @@
       "album": "Grávido",
       "image": "https://i.scdn.co/image/ab67616d00001e02f8c741087f67696c0503851c",
       "url": "https://open.spotify.com/track/0dsn6r2gtpmtcsdDHsjFes"
-    },
-    {
-      "name": "Maitá",
-      "artist": "Doris Monteiro",
-      "album": "Doris Monteiro Agora",
-      "image": "https://i.scdn.co/image/ab67616d00001e02d0a6c747383e725c93d0eed9",
-      "url": "https://open.spotify.com/track/0rqZWIhGrMaPSDlE31Ret1"
-    },
-    {
-      "name": "garota",
-      "artist": "Os Garotin",
-      "album": "OS GAROTIN DE SÃO GONÇALO",
-      "image": "https://i.scdn.co/image/ab67616d00001e02091ecec386a7f74aa484af1b",
-      "url": "https://open.spotify.com/track/1gWCSMEOmVFhltid7q8xTz"
-    },
-    {
-      "name": "Caipifruta - Ao Vivo",
-      "artist": "Naldo Benny",
-      "album": "Multishow ao Vivo Naldo Benny (Deluxe)",
-      "image": "https://i.scdn.co/image/ab67616d00001e0237432508d39e79653410a96f",
-      "url": "https://open.spotify.com/track/26VDheuLQmuegVTR4WbNki"
-    },
-    {
-      "name": "Pick Up the Pieces",
-      "artist": "Average White Band",
-      "album": "AWB",
-      "image": "https://i.scdn.co/image/ab67616d00001e02d4a6817b14d3dea6f23c680c",
-      "url": "https://open.spotify.com/track/2x1LQq8lsUzAA2wNj8yjC9"
-    },
-    {
-      "name": "Xote da Alegria",
-      "artist": "Falamansa",
-      "album": "Essa É Pra Vocês",
-      "image": "https://i.scdn.co/image/ab67616d00001e02b9ec563ef5e85bd6dfdcde9a",
-      "url": "https://open.spotify.com/track/3QQhhSRe31x9qs1NqlOuOS"
     }
   ]
 }
