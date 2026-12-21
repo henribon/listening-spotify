@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T09:41:43.092Z",
+  "generated_at": "2026-12-21T20:53:36.901Z",
   "range": "short_term",
   "range_label": "nas últimas 4 semanas",
   "tracks": [
@@ -25,32 +25,11 @@
       "url": "https://open.spotify.com/track/202E9h0QzLMf6LCwSQZJqp"
     },
     {
-      "name": "Diretoria",
-      "artist": "Furacão 2000, Mc Sapao",
-      "album": "Tsunami",
-      "image": "https://i.scdn.co/image/ab67616d00001e021e145f55c765e22bae8bf755",
-      "url": "https://open.spotify.com/track/3JdOsztPqEgpOaeWTiwD0c"
-    },
-    {
       "name": "Kátia Flávia, A Godiva Do Irajá / Incidental: Garota De Ipanema - Medley",
       "artist": "Fernanda Abreu",
       "album": "Raio X",
       "image": "https://i.scdn.co/image/ab67616d00001e029bdb8d046c5fe3b2fbe98c79",
       "url": "https://open.spotify.com/track/70lDFSVPl2SO70Emrmpxp9"
-    },
-    {
-      "name": "JARDINEIRO",
-      "artist": "Planet Hemp, SekoBass",
-      "album": "JARDINEIROS",
-      "image": "https://i.scdn.co/image/ab67616d00001e026903be287d03e9692e005dcb",
-      "url": "https://open.spotify.com/track/1snMZC9x7LKMcjjW2Cc5G8"
-    },
-    {
-      "name": "Chantilly",
-      "artist": "Naldo Benny",
-      "album": "Fundamental",
-      "image": "https://i.scdn.co/image/ab67616d00001e02f16eeee90453887fbdf684b5",
-      "url": "https://open.spotify.com/track/39D7wGTuu0bYlRln2ughQK"
     },
     {
       "name": "Return of the Mack",
@@ -74,6 +53,13 @@
       "url": "https://open.spotify.com/track/59dxApcsU7GPDiMGxjIc6x"
     },
     {
+      "name": "S.O.S Amor",
+      "artist": "Ed Motta",
+      "album": "AOR (Brazilian Portuguese Version)",
+      "image": "https://i.scdn.co/image/ab67616d00001e0263d85aa5ffbfb7ac154d3fc5",
+      "url": "https://open.spotify.com/track/0rcsPoiEir4Q8qxT1H0x8o"
+    },
+    {
       "name": "Outstanding",
       "artist": "The Gap Band",
       "album": "The Gap Band IV",
@@ -95,25 +81,11 @@
       "url": "https://open.spotify.com/track/7j3EoYkV1dW5s6vKlDdPlT"
     },
     {
-      "name": "S.O.S Amor",
-      "artist": "Ed Motta",
-      "album": "AOR (Brazilian Portuguese Version)",
-      "image": "https://i.scdn.co/image/ab67616d00001e0263d85aa5ffbfb7ac154d3fc5",
-      "url": "https://open.spotify.com/track/0rcsPoiEir4Q8qxT1H0x8o"
-    },
-    {
       "name": "Não Pedi Pra Me Apaixonar",
       "artist": "Bokaloka",
       "album": "De Verdade - Ao Vivo",
       "image": "https://i.scdn.co/image/ab67616d00001e02b0eea93da651d25d46ed9ad8",
       "url": "https://open.spotify.com/track/0zvQ9pOQUeWYYp6uy7uvX7"
-    },
-    {
-      "name": "Victory Lap",
-      "artist": "Fred again.., Skepta, PlaqueBoyMax",
-      "album": "Victory Lap",
-      "image": "https://i.scdn.co/image/ab67616d00001e02bf705b821b031cefe91d7b90",
-      "url": "https://open.spotify.com/track/1lbNgoJ5iMrMluCyhI4OQP"
     },
     {
       "name": "Introduction",
@@ -137,11 +109,39 @@
       "url": "https://open.spotify.com/track/5IKLwqBQG6KU6MP2zP80Nu"
     },
     {
-      "name": "Lindo Lago Do Amor",
-      "artist": "Gonzaguinha",
-      "album": "Grávido",
-      "image": "https://i.scdn.co/image/ab67616d00001e02f8c741087f67696c0503851c",
-      "url": "https://open.spotify.com/track/0dsn6r2gtpmtcsdDHsjFes"
+      "name": "OG BXD",
+      "artist": "KBrum",
+      "album": "Raggaleluia",
+      "image": "https://i.scdn.co/image/ab67616d00001e0261df2ced2f51fd57c020137c",
+      "url": "https://open.spotify.com/track/1NPAjF5CdxzryUjA7J7znm"
+    },
+    {
+      "name": "Mingau de Açai",
+      "artist": "Mestre Cupijó e Seu Ritmo",
+      "album": "Siriá (Analog Africa No. 16)",
+      "image": "https://i.scdn.co/image/ab67616d00001e02074ff39aef3046e470db59b1",
+      "url": "https://open.spotify.com/track/1s2va8g3aG5xNZANRUbid6"
+    },
+    {
+      "name": "Caipifruta - Ao Vivo",
+      "artist": "Naldo Benny",
+      "album": "Multishow ao Vivo Naldo Benny (Deluxe)",
+      "image": "https://i.scdn.co/image/ab67616d00001e0237432508d39e79653410a96f",
+      "url": "https://open.spotify.com/track/26VDheuLQmuegVTR4WbNki"
+    },
+    {
+      "name": "Caipifruta",
+      "artist": "Naldo",
+      "album": "Funk du Bom",
+      "image": "https://i.scdn.co/image/ab67616d00001e02502825339984f2d3cef29627",
+      "url": "https://open.spotify.com/track/2gUle0kIT2Ku3G8zhPQUpg"
+    },
+    {
+      "name": "Chantilly",
+      "artist": "Naldo Benny",
+      "album": "Fundamental",
+      "image": "https://i.scdn.co/image/ab67616d00001e02f16eeee90453887fbdf684b5",
+      "url": "https://open.spotify.com/track/39D7wGTuu0bYlRln2ughQK"
     }
   ]
 }
