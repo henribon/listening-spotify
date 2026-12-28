@@ -1,21 +1,42 @@
 {
-  "generated_at": "2026-12-21T20:53:36.901Z",
+  "generated_at": "2026-12-28T22:06:28.391Z",
   "range": "short_term",
   "range_label": "nas últimas 4 semanas",
   "tracks": [
     {
-      "name": "Cumbia Cianaguera",
-      "artist": "La Luz Roja De San Marcos",
-      "album": "Los Exitos Mas Calientes",
-      "image": "https://i.scdn.co/image/ab67616d00001e02140c515edf8eeee019553b7f",
-      "url": "https://open.spotify.com/track/1Vfmi3mCenArbL67iRjuyv"
+      "name": "Mi Deseo",
+      "artist": "Paco Amoroso",
+      "album": "Mi Deseo/Las Vegas Strip",
+      "image": "https://i.scdn.co/image/ab67616d00001e0238aa4bffdbb17a04457a3349",
+      "url": "https://open.spotify.com/track/3nWoohHkz34xvQqCAiRftV"
     },
     {
-      "name": "Cumbia Cienaguera",
-      "artist": "Aniceto Molina",
-      "album": "El Tigre Sabanero",
-      "image": "https://i.scdn.co/image/ab67616d00001e02433bdfec4809c169c54bdf05",
-      "url": "https://open.spotify.com/track/2fDvHhk6EZGaN7ADLIjLGF"
+      "name": "It Wasn't Me",
+      "artist": "Shaggy, Rik Rok",
+      "album": "Hot Shot",
+      "image": "https://i.scdn.co/image/ab67616d00001e02e1e7f652232e1da799550a4d",
+      "url": "https://open.spotify.com/track/5LIQBa14xlboDhAjw4tFaR"
+    },
+    {
+      "name": "Lo que mato a king kong",
+      "artist": "Carita Negra",
+      "album": "Si no te pega te alegra",
+      "image": "https://i.scdn.co/image/ab67616d00001e0236ba85d46f5fdf3081773709",
+      "url": "https://open.spotify.com/track/3HfUOVEehD47xAorKjpumS"
+    },
+    {
+      "name": "Return of the Mack",
+      "artist": "Mark Morrison",
+      "album": "Return of the Mack",
+      "image": "https://i.scdn.co/image/ab67616d00001e0201841d493ec3808242042c0f",
+      "url": "https://open.spotify.com/track/3jDdpx9PMlfMBS5tOBHFm9"
+    },
+    {
+      "name": "Las Vegas Strip",
+      "artist": "Paco Amoroso",
+      "album": "Mi Deseo/Las Vegas Strip",
+      "image": "https://i.scdn.co/image/ab67616d00001e0238aa4bffdbb17a04457a3349",
+      "url": "https://open.spotify.com/track/5zbjpznHBQnhGDhO3vlf6P"
     },
     {
       "name": "Parrty - Pt. 1",
@@ -25,18 +46,18 @@
       "url": "https://open.spotify.com/track/202E9h0QzLMf6LCwSQZJqp"
     },
     {
-      "name": "Kátia Flávia, A Godiva Do Irajá / Incidental: Garota De Ipanema - Medley",
-      "artist": "Fernanda Abreu",
-      "album": "Raio X",
-      "image": "https://i.scdn.co/image/ab67616d00001e029bdb8d046c5fe3b2fbe98c79",
-      "url": "https://open.spotify.com/track/70lDFSVPl2SO70Emrmpxp9"
+      "name": "OG BXD",
+      "artist": "KBrum",
+      "album": "Raggaleluia",
+      "image": "https://i.scdn.co/image/ab67616d00001e0261df2ced2f51fd57c020137c",
+      "url": "https://open.spotify.com/track/1NPAjF5CdxzryUjA7J7znm"
     },
     {
-      "name": "Return of the Mack",
-      "artist": "Mark Morrison",
-      "album": "Return of the Mack",
-      "image": "https://i.scdn.co/image/ab67616d00001e0201841d493ec3808242042c0f",
-      "url": "https://open.spotify.com/track/3jDdpx9PMlfMBS5tOBHFm9"
+      "name": "Cumbia Cianaguera",
+      "artist": "La Luz Roja De San Marcos",
+      "album": "Los Exitos Mas Calientes",
+      "image": "https://i.scdn.co/image/ab67616d00001e02140c515edf8eeee019553b7f",
+      "url": "https://open.spotify.com/track/1Vfmi3mCenArbL67iRjuyv"
     },
     {
       "name": "Latin Satin",
@@ -67,18 +88,18 @@
       "url": "https://open.spotify.com/track/2yd0XI7g0BhAgY9GkpPClU"
     },
     {
-      "name": "De Graça",
-      "artist": "Marcelo Jeneci",
-      "album": "De Graça",
-      "image": "https://i.scdn.co/image/ab67616d00001e022629950779fbb8a53277643e",
-      "url": "https://open.spotify.com/track/638Sr3UZLksSnozazLeMzn"
+      "name": "Sirenes",
+      "artist": "Big Bllakk, SD9, Pedro Apoema",
+      "album": "Sirenes",
+      "image": "https://i.scdn.co/image/ab67616d00001e02b347c8d998eba6f21b3d8af2",
+      "url": "https://open.spotify.com/track/65pLuhvAvq0tPijFTpqKBP"
     },
     {
-      "name": "Perfidia",
-      "artist": "Pérez Prado",
-      "album": "Coleccion Original",
-      "image": "https://i.scdn.co/image/ab67616d00001e023c5cd1123694baa75c07138d",
-      "url": "https://open.spotify.com/track/7j3EoYkV1dW5s6vKlDdPlT"
+      "name": "Johnny B. Goode - 2002 Remaster",
+      "artist": "Peter Tosh, John Benitez",
+      "album": "Mama Africa",
+      "image": "https://i.scdn.co/image/ab67616d00001e029c33fc76509d3b3e89bd5ce2",
+      "url": "https://open.spotify.com/track/5uPYEStMW3KsXnnLV7iCTw"
     },
     {
       "name": "Não Pedi Pra Me Apaixonar",
@@ -95,6 +116,13 @@
       "url": "https://open.spotify.com/track/2BZoWCq5SGfXqTqJO7oeTA"
     },
     {
+      "name": "Los Dueños del Pabellon",
+      "artist": "Damas Gratis",
+      "album": "El Bonaerense",
+      "image": "https://i.scdn.co/image/ab67616d00001e020ca0aaad3dbd41063065a8df",
+      "url": "https://open.spotify.com/track/2Hd6a7rO8DrHgfGTiDIY8K"
+    },
+    {
       "name": "Woz",
       "artist": "Igor Gonya, Borka & The Gang, We Are Neurotic, Cael Dadian",
       "album": "Woz",
@@ -102,46 +130,18 @@
       "url": "https://open.spotify.com/track/2hmzflhdLG0icNknzG7LxF"
     },
     {
-      "name": "We Are Family - 1995 Remaster",
-      "artist": "Sister Sledge",
-      "album": "We Are Family (1995 Remaster)",
-      "image": "https://i.scdn.co/image/ab67616d00001e02f66d92378b233aa8253e71d2",
-      "url": "https://open.spotify.com/track/5IKLwqBQG6KU6MP2zP80Nu"
-    },
-    {
-      "name": "OG BXD",
-      "artist": "KBrum",
-      "album": "Raggaleluia",
-      "image": "https://i.scdn.co/image/ab67616d00001e0261df2ced2f51fd57c020137c",
-      "url": "https://open.spotify.com/track/1NPAjF5CdxzryUjA7J7znm"
-    },
-    {
-      "name": "Mingau de Açai",
-      "artist": "Mestre Cupijó e Seu Ritmo",
-      "album": "Siriá (Analog Africa No. 16)",
-      "image": "https://i.scdn.co/image/ab67616d00001e02074ff39aef3046e470db59b1",
-      "url": "https://open.spotify.com/track/1s2va8g3aG5xNZANRUbid6"
-    },
-    {
-      "name": "Caipifruta - Ao Vivo",
-      "artist": "Naldo Benny",
-      "album": "Multishow ao Vivo Naldo Benny (Deluxe)",
-      "image": "https://i.scdn.co/image/ab67616d00001e0237432508d39e79653410a96f",
-      "url": "https://open.spotify.com/track/26VDheuLQmuegVTR4WbNki"
-    },
-    {
-      "name": "Caipifruta",
-      "artist": "Naldo",
-      "album": "Funk du Bom",
-      "image": "https://i.scdn.co/image/ab67616d00001e02502825339984f2d3cef29627",
-      "url": "https://open.spotify.com/track/2gUle0kIT2Ku3G8zhPQUpg"
-    },
-    {
-      "name": "Chantilly",
+      "name": "Exagerado",
       "artist": "Naldo Benny",
       "album": "Fundamental",
       "image": "https://i.scdn.co/image/ab67616d00001e02f16eeee90453887fbdf684b5",
-      "url": "https://open.spotify.com/track/39D7wGTuu0bYlRln2ughQK"
+      "url": "https://open.spotify.com/track/0cGlDAUlND2r9X1FduOo8d"
+    },
+    {
+      "name": "Children's Story",
+      "artist": "Slick Rick",
+      "album": "The Great Adventures Of Slick Rick (Deluxe Edition)",
+      "image": "https://i.scdn.co/image/ab67616d00001e02a5234ad1d0dbc9dfc94c5ee5",
+      "url": "https://open.spotify.com/track/15HgR9Ht4obJOcMG4wregp"
     }
   ]
 }
